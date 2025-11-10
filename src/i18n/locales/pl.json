@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "reader": "Czytnik",
+    "admin": "Panel administracyjny"
+  },
+  "home": {
+    "title": "Witaj w ReadSmart",
+    "subtitle": "Platforma do czytania oparta na AI z natychmiastowymi tłumaczeniami i narzędziami do rozumienia tekstu",
+    "startReading": "Zacznij czytać",
+    "adminPanel": "Panel administracyjny",
+    "features": {
+      "translation": {
+        "title": "Natychmiastowe tłumaczenie",
+        "description": "Kliknij dowolne słowo lub zdanie, aby natychmiast przetłumaczyć je na preferowany język."
+      },
+      "questions": {
+        "title": "Pytania AI",
+        "description": "Sprawdź swoje zrozumienie za pomocą pytań generowanych przez AI dla każdej sekcji."
+      },
+      "reading": {
+        "title": "Zoptymalizowane czytanie",
+        "description": "Czysty interfejs bez rozpraszaczy, zaprojektowany do wygodnego czytania długich tekstów."
+      },
+      "multilang": {
+        "title": "Wsparcie wielojęzyczne",
+        "description": "Pełna lokalizacja interfejsu w języku angielskim, polskim i hiszpańskim."
+      }
+    },
+    "cta": {
+      "title": "Gotowy, aby ulepszyć swoje czytanie?",
+      "description": "Zacznij przeglądać naszą kolekcję artykułów z funkcjami opartymi na AI",
+      "button": "Przeglądaj artykuły"
+    }
+  },
+  "reader": {
+    "translate": "Przetłumacz",
+    "translating": "Tłumaczenie...",
+    "questions": "Pytania sprawdzające",
+    "progress": "Postęp czytania",
+    "readingTime": "{{minutes}} min czytania",
+    "by": "autor"
+  },
+  "admin": {
+    "title": "Panel administracyjny",
+    "articles": {
+      "title": "Artykuły",
+      "add": "Dodaj artykuł",
+      "edit": "Edytuj artykuł",
+      "delete": "Usuń artykuł",
+      "published": "Opublikowany",
+      "draft": "Szkic"
+    },
+    "authors": {
+      "title": "Autorzy",
+      "add": "Dodaj autora",
+      "edit": "Edytuj autora",
+      "delete": "Usuń autora"
+    },
+    "form": {
+      "title": "Tytuł",
+      "content": "Treść",
+      "excerpt": "Fragment",
+      "author": "Autor",
+      "language": "Język",
+      "tags": "Tagi",
+      "published": "Opublikowany",
+      "save": "Zapisz",
+      "cancel": "Anuluj",
+      "name": "Imię i nazwisko",
+      "bio": "Biografia"
+    }
+  },
+  "common": {
+    "loading": "Ładowanie...",
+    "error": "Błąd",
+    "success": "Sukces",
+    "confirm": "Potwierdź",
+    "cancel": "Anuluj",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "save": "Zapisz",
+    "search": "Szukaj",
+    "filter": "Filtruj"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Home",
+    "reader": "Reader",
+    "admin": "Admin Panel"
+  },
+  "home": {
+    "title": "Welcome to ReadSmart",
+    "subtitle": "AI-powered reading platform with instant translations and comprehension tools",
+    "startReading": "Start Reading",
+    "adminPanel": "Admin Panel",
+    "features": {
+      "translation": {
+        "title": "Instant Translation",
+        "description": "Click any word or sentence to translate it instantly into your preferred language."
+      },
+      "questions": {
+        "title": "AI Questions",
+        "description": "Test your comprehension with AI-generated questions for each section."
+      },
+      "reading": {
+        "title": "Optimized Reading",
+        "description": "Clean, distraction-free interface designed for comfortable long-form reading."
+      },
+      "multilang": {
+        "title": "Multi-language Support",
+        "description": "Full UI localization in English, Spanish, French, and German."
+      }
+    },
+    "cta": {
+      "title": "Ready to enhance your reading?",
+      "description": "Start exploring our collection of articles with AI-powered features",
+      "button": "Browse Articles"
+    }
+  },
+  "reader": {
+    "translate": "Translate",
+    "translating": "Translating...",
+    "questions": "Comprehension Questions",
+    "progress": "Reading Progress",
+    "readingTime": "{{minutes}} min read",
+    "by": "by"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "articles": {
+      "title": "Articles",
+      "add": "Add Article",
+      "edit": "Edit Article",
+      "delete": "Delete Article",
+      "published": "Published",
+      "draft": "Draft"
+    },
+    "authors": {
+      "title": "Authors",
+      "add": "Add Author",
+      "edit": "Edit Author",
+      "delete": "Delete Author"
+    },
+    "form": {
+      "title": "Title",
+      "content": "Content",
+      "excerpt": "Excerpt",
+      "author": "Author",
+      "language": "Language",
+      "tags": "Tags",
+      "published": "Published",
+      "save": "Save",
+      "cancel": "Cancel",
+      "name": "Name",
+      "bio": "Bio"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "search": "Search",
+    "filter": "Filter"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "reader": "Lector",
+    "admin": "Panel de Administración"
+  },
+  "home": {
+    "title": "Bienvenido a ReadSmart",
+    "subtitle": "Plataforma de lectura impulsada por IA con traducciones instantáneas y herramientas de comprensión",
+    "startReading": "Comenzar a Leer",
+    "adminPanel": "Panel de Administración",
+    "features": {
+      "translation": {
+        "title": "Traducción Instantánea",
+        "description": "Haz clic en cualquier palabra u oración para traducirla instantáneamente a tu idioma preferido."
+      },
+      "questions": {
+        "title": "Preguntas de IA",
+        "description": "Pon a prueba tu comprensión con preguntas generadas por IA para cada sección."
+      },
+      "reading": {
+        "title": "Lectura Optimizada",
+        "description": "Interfaz limpia y sin distracciones diseñada para una lectura cómoda de textos largos."
+      },
+      "multilang": {
+        "title": "Soporte Multiidioma",
+        "description": "Localización completa de la interfaz en inglés, polaco y español."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para mejorar tu lectura?",
+      "description": "Comienza a explorar nuestra colección de artículos con funciones impulsadas por IA",
+      "button": "Explorar Artículos"
+    }
+  },
+  "reader": {
+    "translate": "Traducir",
+    "translating": "Traduciendo...",
+    "questions": "Preguntas de Comprensión",
+    "progress": "Progreso de Lectura",
+    "readingTime": "{{minutes}} min de lectura",
+    "by": "por"
+  },
+  "admin": {
+    "title": "Panel de Administración",
+    "articles": {
+      "title": "Artículos",
+      "add": "Agregar Artículo",
+      "edit": "Editar Artículo",
+      "delete": "Eliminar Artículo",
+      "published": "Publicado",
+      "draft": "Borrador"
+    },
+    "authors": {
+      "title": "Autores",
+      "add": "Agregar Autor",
+      "edit": "Editar Autor",
+      "delete": "Eliminar Autor"
+    },
+    "form": {
+      "title": "Título",
+      "content": "Contenido",
+      "excerpt": "Extracto",
+      "author": "Autor",
+      "language": "Idioma",
+      "tags": "Etiquetas",
+      "published": "Publicado",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "name": "Nombre",
+      "bio": "Biografía"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "save": "Guardar",
+    "search": "Buscar",
+    "filter": "Filtrar"
+  }
+}
